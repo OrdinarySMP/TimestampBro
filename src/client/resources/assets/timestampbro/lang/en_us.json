@@ -1,5 +1,5 @@
 {
-  "text.autoconfig.TimestampBro.Title": "TimestampBro",
+  "text.autoconfig.TimestampBro.title": "TimestampBro",
   "text.autoconfig.TimestampBro.option.generalConfig.enable": "Enable",
   "text.autoconfig.TimestampBro.option.generalConfig.enable.@Tooltip": "Toggle chat timestamps on or off.",
   "text.autoconfig.TimestampBro.option.generalConfig.format": "Format",
